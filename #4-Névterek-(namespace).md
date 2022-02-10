@@ -12,15 +12,15 @@
 
 ```
 #include <iostream>                     //header (fejléc)
-using std::cout;                        //"használjuk a szabványos könyvtár cout-ját", mivel a program tudja, hogy a szabványos könyvtár cout-járól van 
-                                          szó ezért ezt fogja használni.
+using std::cout;                        /*"használjuk a szabványos könyvtár cout-ját", mivel a program tudja, hogy a szabványos könyvtár cout-járól van 
+                                          szó ezért ezt fogja használni.*/
 int main()                              //fő függvény
 {                                       //függvény test nyitása
-  cout<<"Adjon meg egy számot: ";       //mivel tudattuk a rendszerrel, hogy a szabványos könyvtárból származó cout-ot használjuk, ezért itt nem kell 
-                                          kitenni az std:: előtagot.                  
+  cout<<"Adjon meg egy számot: ";       /*mivel tudattuk a rendszerrel, hogy a szabványos könyvtárból származó cout-ot használjuk, ezért itt nem kell 
+                                          kitenni az std:: előtagot. */                 
   int n1=0;                             //változó deklarálása (int=egész)
-  std::cin>>n1;                         //bekért érték eltárolása n1-be, a cin elé még kötelező az std::, mivel nem mondtuk meg a névtérben, hogy ő 
-                                          melyik könyvtár hatókörébe tartozik. 
+  std::cin>>n1;                         /*bekért érték eltárolása n1-be, a cin elé még kötelező az std::, mivel nem mondtuk meg a névtérben, hogy ő 
+                                          melyik könyvtár hatókörébe tartozik.*/ 
   cout<<"A megadott szám: "<<n1;        //a megadott szám kiírása
 return 0;                               //visszatérési érték
 }                                       //függvény test zárása
@@ -30,18 +30,19 @@ return 0;                               //visszatérési érték
 
 ```
 #include <iostream>                      //header (fejléc)
-using std::cin;                          //"használjuk a szabványos könyvtárból a cin,cout,endl prefixumokat, mivel a program tudja, hogy a szabványos 
-using std::cout;                           könyvtárból a cin,cout,endl prefixumokról van szó, ezért ezt fogja használni.
+using std::cin;                          /*"használjuk a szabványos könyvtárból a cin,cout,endl prefixumokat, mivel a program tudja, hogy a szabványos 
+                                         könyvtárból a cin,cout,endl prefixumokról van szó, ezért ezt fogja használni.*/
+using std::cout;
 using std::endl;
 
 int main()                               //fő függvény 
 {                                        //függvény test nyitása
-  cout<<"Adj meg egy számot:"<<endl;     //mivel tudattuk a rendszerrel, hogy a szabványos könyvtárból származó cout-ot és endl-t használjuk, ezért itt 
-                                           nem kell kitenni az std:: előtagot.
+  cout<<"Adj meg egy számot:"<<endl;     /*mivel tudattuk a rendszerrel, hogy a szabványos könyvtárból származó cout-ot és endl-t használjuk, ezért itt 
+                                           nem kell kitenni az std:: előtagot.*/
   int n1=0;
   cin>>n1;                               //változó deklarálása (int=egész)
-  cout<<"A megadott szám: "<<n1;         //mivel tudattuk a rendszerrel, hogy a szabványos könyvtárból származó cout-ot használjuk, ezért itt 
-                                           sem kell kitenni az std:: előtagot.
+  cout<<"A megadott szám: "<<n1;         /*mivel tudattuk a rendszerrel, hogy a szabványos könyvtárból származó cout-ot használjuk, ezért itt 
+                                           sem kell kitenni az std:: előtagot.*/
   return 0;                              //visszatérési érték
 }                                        //függvény test zárása
 
@@ -56,12 +57,12 @@ using namespace std;                     //használjuk az std névteret
 
 int main()                               //fő függvény 
 {                                        //függvény test nyitása
-  cout<<"Adj meg egy számot:"<<endl;     //mivel tudattuk a rendszerrel, hogy a szabványos könyvtárt használjuk, ezért itt 
-                                           nem kell kitenni az std:: előtagot.
+  cout<<"Adj meg egy számot:"<<endl;     /*mivel tudattuk a rendszerrel, hogy a szabványos könyvtárt használjuk, ezért itt 
+                                           nem kell kitenni az std:: előtagot.*/
   int n1=0;
   cin>>n1;                               //változó deklarálása (int=egész)
-  cout<<"A megadott szám: "<<n1;         //mivel tudattuk a rendszerrel, hogy a szabványos könyvtárt használjuk, ezért itt 
-                                           sem kell kitenni az std:: előtagot.
+  cout<<"A megadott szám: "<<n1;         /*mivel tudattuk a rendszerrel, hogy a szabványos könyvtárt használjuk, ezért itt 
+                                           sem kell kitenni az std:: előtagot.*/
   return 0;                              //visszatérési érték
 }                                        //függvény test zárása
 ```
