@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/MrHumanRebel/sze_programozas/main/Repo/arithmetic_types_size.png)
