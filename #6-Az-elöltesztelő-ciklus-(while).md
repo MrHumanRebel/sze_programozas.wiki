@@ -2,9 +2,17 @@
 * Az utasítások általában szekvenciálisan hajtódnak végre.
 * Szekvenciáis sorrend:  | Kezdés --> Kijelentés1 --> Kijelentés2 --> Kijelentés3 --> Vége |
 ## While utasítás:
-* **A while utasítás ismételten végrehajtja a kód egy részét, mindaddig amíg az adott feltétel igaz!**
+* A feltételes ciklus olyankor használatos, amikor nem feltétlenül ismert előre, hogy futásidőben hányszor kell a ciklusnak lefutnia.
+* Az viszont ismert, hogy milyen feltétel teljesülése esetén kell a programnak tovább futnia vagy leállnia.
+* A feltétel teljesülését vizsgálhatjuk a ciklusfejben vagy a ciklusvégben is; a különbség abban fog állni, hogy legalább egyszer lefut-e a ciklus.
+
 ## Felépítése:
 ![alt text](https://i.imgur.com/32hSBYN.png)
+```
+Ismételd, amíg a feltétel igaz
+  utasítások
+ciklus vége
+```
 ## 1. Példa kód elemzéssel
 ```
 #include <iostream>                      //header (fejléc)
