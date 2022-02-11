@@ -1,4 +1,4 @@
-# Mi az a komment és miért fontos?
+## Mi az a komment és miért fontos?
 * A kommentek/megjegyzések, olyan programszövegek, amelyeket a fordító figyelmen kívül hagy.
 * A kommentek segítik a program sorai közötti tájékozódást az olvasók számára.
 ## Két féle komment típus létezik:
