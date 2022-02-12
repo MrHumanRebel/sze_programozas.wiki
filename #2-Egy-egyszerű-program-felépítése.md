@@ -26,7 +26,7 @@ return 0;
 using namespace std;            // Névtér funkció beállítása
 int main()                      // Főfüggvény
 {                               // Függvény test nyitása
-  cout<< "Szevasz világ!;       // Utasítások (cout=kiírás)
+  cout<< "Szevasz világ!";      // Utasítások (cout = kiírás)
   return 0;                     // Visszatérési érték megadás
 }                               // Függvény test zárása
 ```
