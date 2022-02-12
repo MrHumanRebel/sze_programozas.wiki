@@ -1,22 +1,22 @@
-# Iostream könyvtár
-* Az iostream könyvtár szolgálja a kimenet és bemenet kezelését.
-* iostream = InputOutputStream, ez a standard könyvtár része.
+# Az `iostream` könyvtár
+* Az `iostream` könyvtár szolgálja a kimenet és bemenet kezelését.
+* `iostream` = `InputOutputStream`, ez a standard könyvtár része.
 * iostream szétbontása:
-  * istream -> Input Stream
-  * ostream -> Output Stream
+  * `istream` -> Input Stream
+  * `ostream` -> Output Stream
 * Stream: egy bemeneti/kimeneti eszközről beolvasott vagy beírt karaktersorozat.
 
 ## Az iostream könyvtár négy bemeneti/kimeneti objektuma:
-* cin - szabványos bemenet -> Istream típusú
-* cout - szabványos kimenet -> Ostream típusú
-* cerr - szabványos hibaobjektum -> Ostream típusú
-* clog - általános információk (pl napló) -> Ostream típusú
+* `cin` - szabványos bemenet -> Istream típusú
+* `cout` - szabványos kimenet -> Ostream típusú
+* `cerr` - szabványos hibaobjektum -> Ostream típusú
+* `clog` - általános információk (pl napló) -> Ostream típusú
 
-A cin illetve a cout parancsokat használjuk legtöbbször!
+A `cin` illetve a `cout` parancsokat használjuk legtöbbször!
 
-## Példa kód elemzéssel
+## Példakód, elemzéssel
 
-```
+```cpp
 #include <iostream>                                                       //header (fejléc)
 int main()                                                                //fő függvény
 {                                                                         //függvény test nyitása
@@ -40,8 +40,8 @@ std::cout<<"Adjon meg két számot: "<<std::endl;
 - "Adjon meg két számot: " = string (karakterlánc) literál, ez lesz kiírva a felhasználó számára.
 - endl = end line.
 - std::endl = manipulátor, manipulálja az adatfolyamot és a következő sorba viszi az irányítást (soremelés).
-
 ``` 
+
 ```
 std::cin>>n1>>n2;  
 
