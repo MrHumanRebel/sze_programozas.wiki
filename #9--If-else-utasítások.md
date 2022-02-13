@@ -1,5 +1,5 @@
-## If utasítás
-*Az if utasítást akkor használjuk egy kódblokk végrehajtására, ha egy bizonyos feltétel teljesül.
+## `If` utasítás
+*Az `if` utasítást akkor használjuk egy kódblokk végrehajtására, ha egy bizonyos feltétel teljesül.
 ## Felépítése:
 ![alt text](https://i.postimg.cc/pT5zwy61/ifutasitas.png)
 ```
