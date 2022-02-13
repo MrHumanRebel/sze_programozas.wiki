@@ -1,13 +1,13 @@
 # Mi az a névtér?
 * A névtér egy deklaratív régió, amely hatókört biztosít a benne lévő azonosítóknak (típusok, függvények, változók, stb... nevei).
-* A névterek a kód logikai csoportokba rendezésére és a névütközések megelőzésére szolgálnak, amelyek különösen akkor fordulnak elő,ha a kód több könyvtárat tartalmaz
-* pl: std::cout - a cout a szabványos könyvtárban van deklarálva.
+* A névterek a kód logikai csoportokba rendezésére és a névütközések megelőzésére szolgálnak, amelyek különösen akkor fordulnak elő, ha a kód több könyvtárat tartalmaz
+* pl: `std::cout` - a `cout` a szabványos könyvtárban van deklarálva.
 * A névtér egy olyan régi, amely megadja az azonosító hatókörét.
 ## Az std névtér:
-* Nem írthatunk egy kódban simán cin-t vagy cout-ot, mivel az std névtér alá tartoznak, ezért std::cin-t és std::cout-ot kell használnunk.
+* Nem írthatunk egy kódban simán `cin`-t vagy `cout`-ot, mivel az `std` névtér alá tartoznak, ezért `std::cin`-t és `std::cout`-ot kell használnunk.
 * Ezzel sokkal több karaktert kell használunk és nagyobb a hibaéehetőség is.
 ## Névterek deklarálása
-* A 'using' deklaráció lehetővé teszi, hogy a névtérből származó nevet használjuk anélkül, hogy a nevet névtér_neve::prefixum előtaggal minősítenénk.
+* A 'using' deklaráció lehetővé teszi, hogy a névtérből származó nevet használjuk anélkül, hogy a nevet `névtér_neve::prefixum` előtaggal minősítenénk.
 ## 1. Példa kód elemzéssel.
 
 ```cpp
