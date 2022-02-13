@@ -14,7 +14,7 @@ Ismételd, amíg a feltétel igaz
 ciklus vége
 ```
 ## 1. Példa kód elemzéssel
-```
+```cpp
 #include <iostream>                      //header (fejléc)
 using namespace std;                     //használjuk az std névteret
 int main()                               //fő függvény
@@ -27,7 +27,7 @@ int main()                               //fő függvény
 }                                        //függvény test zárása
 ```
 ## 2. Példa kód elemzéssel
-```
+```cpp
 #include <iostream>                       //header (fejléc)
 using namespace std;                      //használjuk az std névteret
 int main()                                //fő függvény
