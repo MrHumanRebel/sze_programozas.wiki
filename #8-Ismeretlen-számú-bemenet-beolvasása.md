@@ -26,7 +26,7 @@ int main()                                   // fő függvény
   while(cin>>ertek){                         // while ciklus indítása, istream feltétele, bemenet figyelése
     össz+=ertek;                             // `össz` változóhoz hozzá adja az `ertek` változó értékét.
   }                                          // while ciklus zárása.
-  cout<<"Az összeg= "<<össz<<endl;           // kiírás, "Az összeg=" string után az `ertek` változó értékét írja ki.
+  cout<<"Az összeg= "<<össz<<endl;           // "Az összeg=" string után az `ertek` változó értékét írja ki.
   return 0;                                  // visszatérési érték.
 }                                            // függvény test zárása.
 ```
