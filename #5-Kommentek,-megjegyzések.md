@@ -6,7 +6,7 @@
   * Az egysoros megjegyzés dupla per jellel (//) kezdődik és új sorral végződik.
   * A szöveg bármit tartalmazhat, még dupla per jeleket is.
 * Példa egysoros megjegyzésre:
-``` 
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -21,7 +21,7 @@ int main()
 * Két határolót használ. (/*  ...  */)
 * Ezek a megjegyzések bármit tartalmazhatnak ami nem */ , mivel ez a lezáró határoló.
 * Példa egy páros megjegyzésre:
-``` 
+```cpp
 #include <iostream>
 using namespace std;
 
