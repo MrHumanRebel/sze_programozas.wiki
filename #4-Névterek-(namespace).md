@@ -10,7 +10,7 @@
 * A 'using' deklaráció lehetővé teszi, hogy a névtérből származó nevet használjuk anélkül, hogy a nevet névtér_neve::prefixum előtaggal minősítenénk.
 ## 1. Példa kód elemzéssel.
 
-```
+```cpp
 #include <iostream>                     //header (fejléc)
 using std::cout;                        /*"használjuk a szabványos könyvtár cout-ját", mivel a program tudja, hogy a szabványos könyvtár cout-járól van 
                                           szó ezért ezt fogja használni.*/
@@ -28,7 +28,7 @@ return 0;                               //visszatérési érték
 ``` 
 ## 2. Példa kód elemzéssel.
 
-```
+```cpp
 #include <iostream>                      //header (fejléc)
 using std::cin;                          /*"használjuk a szabványos könyvtárból a cin,cout,endl prefixumokat, mivel a program tudja, hogy a szabványos 
                                          könyvtárból a cin,cout,endl prefixumokról van szó, ezért ezt fogja használni.*/
@@ -51,7 +51,7 @@ Probléma: minden egyes használt névhez (pl: cin,cout,endl) meg kell adnunk a 
 Megoldás: használjuk ezek összefoglalóját: using namespace std;
 ```
 ## 2. Példa kód using namespace std; -vel.
-```
+```cpp
 #include <iostream>                      //header (fejléc)
 using namespace std;                     //használjuk az std névteret
 
