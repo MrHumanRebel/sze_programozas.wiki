@@ -19,13 +19,13 @@ using namespace std;                                //használjuk az `std` névt
 
 int main()                                          //fő függvény
 {                                                   //függvény test nyitása
-  int szám=0;                                       //`szám` változó deklarálása (int=egész) (a mi esetünkben a szám változó értéke 0)
+  int szám=0;                                       //szám változó deklarálása (int=egész) (a mi esetünkben a szám változó értéke 0)
   cout<<"Adjon meg egy számot: "<<endl;             //kiírás a felhasználó számára 
-  cin>>szám;                                        //`szám` változó bekérése
-  if(szám>10)                                       //`if` utasítás feltétele 
-    {                                               //`if` utasítás nyitása
-    cout<<"A szám nagyobb 10-nél.";                 //ha a megadott `szám` változó kisebb mint 10, akkor ez a kiírás lép érvénybe
-    }                                               //`if` utasítás zárása
+  cin>>szám;                                        //szám változó bekérése
+  if(szám>10)                                       //if utasítás feltétele 
+    {                                               //if utasítás nyitása
+    cout<<"A szám nagyobb 10-nél.";                 //ha a megadott szám változó kisebb mint 10, akkor ez a kiírás lép érvénybe
+    }                                               //if utasítás zárása
   return 0;                                         //visszatérési érték
 }                                                   // függvény test zárása
 ```
@@ -35,21 +35,21 @@ int main()                                          //fő függvény
 using namespace std;
 
 #include <iostream>                                 //header (fejléc)
-using namespace std;                                //használjuk az `std` névteret
+using namespace std;                                //használjuk az std névteret
 
 int main()                                          //fő függvény
 {                                                   //függvény test nyitása
-  int szám=0;                                       //`szám` változó deklarálása (int=egész) (a mi esetünkben a szám változó értéke 0)
+  int szám=0;                                       //szám változó deklarálása (int=egész) (a mi esetünkben a szám változó értéke 0)
   cout<<"Adjon meg egy számot: "<<endl;             //kiírás a felhasználó számára 
-  cin>>szám;                                        //`szám` változó bekérése
-  if(szám>10)                                       //`if` utasítás feltétele 
-    {                                               //`if` utasítás nyitása
-    cout<<"A szám nagyobb 10-nél.";                 //ha a megadott `szám` változó nagyobb mint 10, akkor ez a kiírás lép érvénybe
-    }                                               //`if` utasítás zárása
-  else                                              //`else` utasítás
-    {                                               //`else` utasítás nyitása
-    cout<<"A szám kisebb vagy egyenlő 10-zel.";     //ha a megadott `szám` változó kisebb vagy egyenlő mint 10, akkor ez a kiírás lép érvénybe
-    }                                               //`else` utasítás zárása
+  cin>>szám;                                        //szám változó bekérése
+  if(szám>10)                                       //if utasítás feltétele 
+    {                                               //if utasítás nyitása
+    cout<<"A szám nagyobb 10-nél.";                 //ha a megadott szám változó nagyobb mint 10, akkor ez a kiírás lép érvénybe
+    }                                               //if utasítás zárása
+  else                                              //else utasítás
+    {                                               //else utasítás nyitása
+    cout<<"A szám kisebb vagy egyenlő 10-zel.";     //ha a megadott szám változó kisebb vagy egyenlő mint 10, akkor ez a kiírás lép érvénybe
+    }                                               //else utasítás zárása
   return 0;                                         //visszatérési érték
 }                                                   // függvény test zárása
 ```
